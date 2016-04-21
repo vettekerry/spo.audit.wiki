@@ -1,0 +1,14 @@
+Have you ever wanted to know how fast your site collections are growing and track it over time?
+
+Would you like to track permissions changes over time for site collection admins, sub-sites and lists?
+
+How many lists do you have over the list item view threshold? Has the threshold been changed on some lists?
+
+How many sites do you have that haven’t been used in 6 months?
+
+**You can answer these questions and many more with SPO.Audit!**
+
+**SPO.Audit is a Windows application that collects data on SharePoint site collections from a remote client. The application uses the SharePoint CSOM and web services to collect the data. The data can be stored in an Access or SQL database.**
+
+_**This release is an Alpha. There will be bugs. Please post any questions or bugs in the Discussions section above. Thank you!**_
+
