@@ -1,3 +1,5 @@
+## SPO.Audit Overview
+
 Have you ever wanted to know how fast your site collections are growing and track it over time?
 
 Would you like to track permissions changes over time for site collection admins, sub-sites and lists?
@@ -31,5 +33,16 @@ Future enhancements:
 * OneDrive for Business data 
 * Managed Metadata 
 * Looking for suggestions
+
+This utility currently requires:
+Access 2010 runtime if saving data to an Access database
+[Download Access 2010 Runtime](https://www.microsoft.com/en-us/download/details.aspx?id=13255)
+
+Databases supported:
+ Microsoft Access 2010 or higher
+ Microsoft SQL Server 2008 R2 or higher
+
+Notes:
+- The current version does not support a command-line implementation
 
 [[images/SPO.AuditMainWindow.png]]
