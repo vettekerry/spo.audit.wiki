@@ -39,8 +39,8 @@ Access 2010 runtime if saving data to an Access database
 [Download Access 2010 Runtime](https://www.microsoft.com/en-us/download/details.aspx?id=13255)
 
 Databases supported:
- Microsoft Access 2010 or higher
- Microsoft SQL Server 2008 R2 or higher
+* Microsoft Access 2010 or higher
+* Microsoft SQL Server 2008 R2 or higher
 
 Notes:
 - The current version does not support a command-line implementation
