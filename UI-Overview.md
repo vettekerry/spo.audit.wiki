@@ -8,7 +8,7 @@ Select the type of SharePoint farm you would like to connect to.
 
 **Use Default Credentials** – Selecting this checkbox will use the current logged in user account. This is not available for SharePoint Online.
 
-Data
+### Data
 
 Select the type of database to store the audit data using the button. This will display the Database Selection Dialog.
 
