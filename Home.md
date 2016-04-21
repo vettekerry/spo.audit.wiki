@@ -17,3 +17,19 @@ SPO.Audit works with:
 * SharePoint 2013 On-Premises 
 * SharePoint 2010 On-Premises (some data not available) 
 * SharePoint 2016 – In testing
+
+The data collected includes:
+* Site collection settings 
+* Sub-site settings and stats 
+* List settings and stats 
+* 2013 Workflows – Definitions, subscriptions and instances 
+* 2010 Workflows – Templates and associations 
+* And many more + additional data to be added
+
+Future enhancements:
+* Reporting 
+* OneDrive for Business data 
+* Managed Metadata 
+* Looking for suggestions
+
+
