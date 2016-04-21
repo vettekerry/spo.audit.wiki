@@ -12,3 +12,8 @@ How many sites do you have that haven’t been used in 6 months?
 
 _**This release is an Alpha. There will be bugs. Please post any questions or bugs in the Discussions section above. Thank you!**_
 
+SPO.Audit works with:
+* SharePoint Online (as of 4/2016) 
+* SharePoint 2013 On-Premises 
+* SharePoint 2010 On-Premises (some data not available) 
+* SharePoint 2016 – In testing
