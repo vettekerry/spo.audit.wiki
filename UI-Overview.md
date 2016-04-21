@@ -1,4 +1,5 @@
-## SharePoint Farm and Authentication
+[[images/SPO.AuditMainWindow.png]]
+### SharePoint Farm and Authentication
 
 Select the type of SharePoint farm you would like to connect to.
 
