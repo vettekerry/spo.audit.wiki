@@ -32,4 +32,4 @@ Future enhancements:
 * Managed Metadata 
 * Looking for suggestions
 
-
+[[images/SPO.AuditMainWindow.png]]
